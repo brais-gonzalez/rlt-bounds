@@ -1,0 +1,172 @@
+{
+    "number_of_variables": 2,
+    "number_of_integer_variables": 2,
+    "number_of_binary_variables": 0,
+    "maximize": 0,
+    "number_of_constraints": 2,
+    "number_of_equality_constraints": 0,
+    "number_of_linear_constraints": 1,
+    "number_of_quadratic_constraints": 1,
+    "degree": 2,
+    "number_of_rlt_variables_after_linearization": 2,
+    "number_of_monomials": 8,
+    "number_of_linear_monomials": 5,
+    "number_of_quadratic_monomials": 3,
+    "number_of_rlt_variables": 4,
+    "number_of_linear_rlt_variables": 2,
+    "number_of_quadratic_rlt_variables": 2,
+    "proportion_of_negative_coefficients_in_objfun": 0.5,
+    "density": 0.8,
+    "number_of_constraints_and_objfun_in_which_each_variable_appears": [
+        3,
+        3
+    ],
+    "percentage_of_monomials_in_each_constraint_and_objfun": [
+        4,
+        0,
+        0
+    ],
+    "variable_densities_RLT_variables": [
+        0.5,
+        0.5
+    ],
+    "variable_densities_monomials": [
+        0.5,
+        0.5
+    ],
+    "variable_ranges": [
+        200,
+        200
+    ],
+    "variable_degrees": [
+        2,
+        2
+    ],
+    "coefficients": [
+        0.1,
+        1,
+        0.333333,
+        1,
+        16,
+        1,
+        4,
+        1
+    ],
+    "variable_mean_coefficient": [
+        4.25,
+        1.75
+    ],
+    "intersection_graph_density": 0,
+    "intersection_graph_transitivity": 0,
+    "intersection_greedy_max_modularity": 0,
+    "intersection_graph_treewidth": 0,
+    "intersection_nodes_degree_centrality": [
+        0.0,
+        0.0
+    ],
+    "intersection_nodes_betweenness_centrality": [
+        0.0,
+        0.0
+    ],
+    "intersection_nodes_closeness_centrality": [
+        0.0,
+        0.0
+    ],
+    "intersection_nodes_eigenvector_centrality": [
+        0.5,
+        0.5
+    ],
+    "intersection_igraph_nodes_degree_centrality": [
+        0.0,
+        0.0
+    ],
+    "intersection_igraph_nodes_betweenness_centrality": [
+        0.0,
+        0.0
+    ],
+    "intersection_igraph_nodes_closeness_centrality": [
+        0,
+        0
+    ],
+    "intersection_igraph_nodes_eigenvector_centrality": [
+        0.5,
+        0.5
+    ],
+    "alternative_graph_density": 0.38095238095238093,
+    "alternative_graph_transitivity": 0,
+    "alternative_greedy_max_modularity": 0.1484375,
+    "alternative_graph_treewidth": 2,
+    "alternative_nodes_degree_centrality": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.5,
+        0.16666666666666666,
+        0.6666666666666666,
+        0.3333333333333333,
+        0.3333333333333333
+    ],
+    "alternative_nodes_betweenness_centrality": [
+        0.08888888888888888,
+        0.08888888888888888,
+        0.28888888888888886,
+        0.0,
+        0.5555555555555555,
+        0.05555555555555555,
+        0.05555555555555555
+    ],
+    "alternative_nodes_closeness_centrality": [
+        0.5454545454545454,
+        0.5454545454545454,
+        0.6666666666666666,
+        0.46153846153846156,
+        0.75,
+        0.5,
+        0.5
+    ],
+    "alternative_nodes_eigenvector_centrality": [
+        0.34190567716722464,
+        0.34190567716722464,
+        0.4691900189590006,
+        0.2146213353754487,
+        0.5417746728320897,
+        0.3213095300720453,
+        0.3213095300720453
+    ],
+    "alternative_igraph_nodes_degree_centrality": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.5,
+        0.16666666666666666,
+        0.6666666666666666,
+        0.3333333333333333,
+        0.3333333333333333
+    ],
+    "alternative_igraph_nodes_betweenness_centrality": [
+        0.08888888888888888,
+        0.08888888888888888,
+        0.28888888888888886,
+        0.0,
+        0.5555555555555555,
+        0.05555555555555555,
+        0.05555555555555555
+    ],
+    "alternative_igraph_nodes_closeness_centrality": [
+        0.5454545454545454,
+        0.5454545454545454,
+        0.6666666666666666,
+        0.46153846153846156,
+        0.75,
+        0.5,
+        0.5
+    ],
+    "alternative_igraph_nodes_eigenvector_centrality": [
+        0.34190534872411044,
+        0.34190534872411055,
+        0.46919032437987646,
+        0.21462037306834492,
+        0.5417743201637785,
+        0.32131027528782474,
+        0.3213102752878251
+    ],
+    "number_of_negative_variables": 0
+}

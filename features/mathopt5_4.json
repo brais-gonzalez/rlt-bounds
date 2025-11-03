@@ -1,0 +1,172 @@
+{
+    "number_of_variables": 1,
+    "number_of_integer_variables": 0,
+    "number_of_binary_variables": 0,
+    "maximize": 0,
+    "number_of_constraints": 0,
+    "number_of_equality_constraints": 0,
+    "number_of_linear_constraints": 0,
+    "number_of_quadratic_constraints": 0,
+    "degree": 8,
+    "number_of_rlt_variables_after_linearization": 7,
+    "number_of_monomials": 8,
+    "number_of_linear_monomials": 1,
+    "number_of_quadratic_monomials": 1,
+    "number_of_rlt_variables": 8,
+    "number_of_linear_rlt_variables": 1,
+    "number_of_quadratic_rlt_variables": 1,
+    "proportion_of_negative_coefficients_in_objfun": 0.5,
+    "density": 1,
+    "number_of_constraints_and_objfun_in_which_each_variable_appears": [
+        1
+    ],
+    "percentage_of_monomials_in_each_constraint_and_objfun": [
+        8
+    ],
+    "variable_densities_RLT_variables": [
+        1
+    ],
+    "variable_densities_monomials": [
+        1
+    ],
+    "variable_ranges": [
+        5
+    ],
+    "variable_degrees": [
+        8
+    ],
+    "coefficients": [
+        8556,
+        14997,
+        14766,
+        8851,
+        3270,
+        717,
+        84,
+        4
+    ],
+    "variable_mean_coefficient": [
+        6405.62
+    ],
+    "intersection_graph_density": 0,
+    "intersection_graph_transitivity": 0,
+    "intersection_greedy_max_modularity": 0,
+    "intersection_graph_treewidth": 0,
+    "intersection_nodes_degree_centrality": [
+        1
+    ],
+    "intersection_nodes_betweenness_centrality": [
+        0.0
+    ],
+    "intersection_nodes_closeness_centrality": [
+        0.0
+    ],
+    "intersection_nodes_eigenvector_centrality": [
+        1.0
+    ],
+    "intersection_igraph_nodes_degree_centrality": [
+        0
+    ],
+    "intersection_igraph_nodes_betweenness_centrality": [
+        0.0
+    ],
+    "intersection_igraph_nodes_closeness_centrality": [
+        0
+    ],
+    "intersection_igraph_nodes_eigenvector_centrality": [
+        1.0
+    ],
+    "alternative_graph_density": 0.2222222222222222,
+    "alternative_graph_transitivity": 0,
+    "alternative_greedy_max_modularity": 0.0,
+    "alternative_graph_treewidth": 1,
+    "alternative_nodes_degree_centrality": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        1.0
+    ],
+    "alternative_nodes_betweenness_centrality": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+    ],
+    "alternative_nodes_closeness_centrality": [
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        1.0
+    ],
+    "alternative_nodes_eigenvector_centrality": [
+        0.2500001995390873,
+        0.2500001995390873,
+        0.2500001995390873,
+        0.2500001995390873,
+        0.2500001995390873,
+        0.2500001995390873,
+        0.2500001995390873,
+        0.2500001995390873,
+        0.7071062168043301
+    ],
+    "alternative_igraph_nodes_degree_centrality": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        1.0
+    ],
+    "alternative_igraph_nodes_betweenness_centrality": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+    ],
+    "alternative_igraph_nodes_closeness_centrality": [
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        0.5333333333333333,
+        1.0
+    ],
+    "alternative_igraph_nodes_eigenvector_centrality": [
+        0.2500000000000001,
+        0.2500000000000001,
+        0.25000000000000006,
+        0.25000000000000006,
+        0.25,
+        0.25000000000000006,
+        0.25000000000000006,
+        0.2500000000000001,
+        0.7071067811865476
+    ],
+    "number_of_negative_variables": 1
+}
